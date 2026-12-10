@@ -1,5 +1,4 @@
 # Rapport : une file FIFO immuable en Scala
- **AIT OUCHEGGOU Sofia** - **Programmation Fonctionnelle**
 ## 1. Principe
 
 Une file FIFO fait sortir les éléments dans leur ordre d'arrivée.
